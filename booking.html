@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Vacation Planner | Booking</title>
+    <link rel="icon" href="images/favicon.jpg" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body style="font-family: Poppins, sans-serif;">
+
+    <center>
+        <img src="images/logo.png" alt="Vacation Planner Logo" width="100">
+        <h1>Vacation Planner</h1>
+        <p><i>Plan • Explore • Travel</i></p>
+    </center>
+
+    <hr>
+
+    <center>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="destinations.html">Destinations</a> |
+            <a href="booking.html"><b>Booking</b></a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </center>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Book Your Vacation</h2>
+            <p>Fill in the form below to book your dream vacation.</p>
+        </section>
+
+        <hr>
+
+        <form>
+
+            <fieldset>
+                <legend><b>Personal Information</b></legend>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"><br><br>
+
+                <label for="age">Age:</label><br>
+                <input type="number" id="age" name="age" min="18" max="100">
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><b>Trip Details</b></legend>
+
+                <label for="destination">Destination:</label><br>
+                <input list="places" id="destination" name="destination">
+
+                <datalist id="places">
+                    <option value="Goa">
+                    <option value="Kerala">
+                    <option value="Ooty">
+                    <option value="Paris">
+                    <option value="Dubai">
+                </datalist>
+
+                <br><br>
+
+                <label for="date">Travel Date:</label><br>
+                <input type="date" id="date" name="date"><br><br>
+
+                <label for="package">Package Type:</label><br>
+
+                <select id="package" name="package">
+                    <optgroup label="Domestic">
+                        <option>Goa</option>
+                        <option>Kerala</option>
+                        <option>Ooty</option>
+                    </optgroup>
+
+                    <optgroup label="International">
+                        <option>Paris</option>
+                        <option>Dubai</option>
+                    </optgroup>
+                </select>
+
+                <br><br>
+
+                <label>Transportation:</label><br>
+
+                <input type="radio" id="flight" name="transport">
+                <label for="flight">Flight</label>
+
+                <input type="radio" id="train" name="transport">
+                <label for="train">Train</label>
+
+                <br><br>
+
+                <label>Additional Services:</label><br>
+
+                <input type="checkbox" id="hotel">
+                <label for="hotel">Hotel Booking</label><br>
+
+                <input type="checkbox" id="food">
+                <label for="food">Food Included</label><br>
+
+                <input type="checkbox" id="guide">
+                <label for="guide">Tour Guide</label>
+
+                <br><br>
+
+                <label for="message">Special Requests:</label><br>
+                <textarea id="message" rows="5" cols="40"></textarea>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><b>Booking Status</b></legend>
+
+                <label>Package Availability:</label><br>
+                <meter value="80" min="0" max="100">80%</meter>
+
+                <br><br>
+
+                <label>Booking Progress:</label><br>
+                <progress value="60" max="100"></progress>
+
+                <br><br>
+
+                <output>Booking Form Ready</output>
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Book Now</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+        <center>
+
+            <address>
+                <i class="fa-solid fa-location-dot"></i>
+                Salem, Tamil Nadu
+
+                <br><br>
+
+                <i class="fa-solid fa-envelope"></i>
+                vacationplanner@gmail.com
+
+                <br><br>
+
+                <i class="fa-solid fa-phone"></i>
+                +91 98765 43210
+            </address>
+
+            <p>
+                <small>© 2026 Vacation Planner. All Rights Reserved.</small>
+            </p>
+
+        </center>
+
+    </footer>
+
+</body>
+
+</html>
